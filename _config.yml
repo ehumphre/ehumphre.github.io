@@ -1,6 +1,6 @@
-title: "Blog Title"
-author: "Blog Author"
-description: "My blog"
+title: "Emily Humphreys"
+author: "Emily Humphreys"
+description: "PhD Candidate at the University of Washignton"
 permalink: /:title/
 lang: "en"
 excerpt_separator: "\n\n\n"
