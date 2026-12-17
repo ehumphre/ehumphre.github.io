@@ -25,6 +25,8 @@ navigation:                     # accepts {file, title, url, icon, sidebaricon}
 external:                       # accepts {file, title, url, icon, sidebaricon}
   - {title: Mail, icon: envelope, url: "mailto:ehumphre@uw.edu"}
   - {title: Github, icon: github, url: "https://github.com/ehumphre"}
+  - {title: Bluesky, icon: bluesky, url: "https://bsky.app/profile/astragaler.bsky.social"}
+ 
 
 comments:
 #  disqus_shortname: ""         # see https://disqus.com
